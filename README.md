@@ -11,11 +11,17 @@
 </p>
 
 <p align="center">
-  <img src="./assets/id-dashboard.svg?v=3" alt="Verified ID and Telemetry" width="100%" />
+  <img src="./assets/id-dashboard.svg?v=5" alt="Verified ID and Telemetry" width="100%" />
 </p>
 
 <p align="center">
   <img src="./assets/connect.svg?v=3" alt="Connect with Vrushabh B" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/hey-vrushi-17">
+    <img src="https://streak-stats.demolab.com?user=hey-vrushi-17&background=0b0a17&border=2bd9ff&stroke=1e293b&ring=2bd9ff&fire=ff4f8b&currStreakNum=2bd9ff&sideNums=ff4f8b&currStreakLabel=f8fafc&sideLabels=cbd5e1&dates=94a3b8&hide_border=false" alt="GitHub Streak" width="100%" />
+  </a>
 </p>
 
 <p align="center">

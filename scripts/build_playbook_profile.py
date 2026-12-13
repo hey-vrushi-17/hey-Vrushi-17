@@ -429,10 +429,10 @@ def build_id_dashboard(res: dict) -> str:
         bx += bw + 3.2
 
     stats = [
-        ("PUBLIC REPOS", "6", "Verified GitHub API", BLUE),
-        ("FOLLOWERS", "18", "Verified GitHub API", CRIMSON),
-        ("FOLLOWING", "15", "Verified GitHub API", BLUE),
-        ("PUBLIC STARS", "5", "Across public repos", CRIMSON),
+        ("CONTRIBUTIONS (1Y)", "21", "Verified GraphQL · 2026-12-13", BLUE),
+        ("COMMITS (1Y)", "14", "Verified GraphQL · 2026-12-13", CRIMSON),
+        ("PUBLIC REPOS", "6", "18 Followers · 15 Following", BLUE),
+        ("PUBLIC STARS", "5", "Across public repositories", CRIMSON),
     ]
     stat_cards = []
     for idx, (label, val, note, col) in enumerate(stats):
@@ -565,11 +565,17 @@ def build_readme() -> str:
 </p>
 
 <p align="center">
-  <img src="./assets/id-dashboard.svg?v=3" alt="Verified ID and Telemetry" width="100%" />
+  <img src="./assets/id-dashboard.svg?v=5" alt="Verified ID and Telemetry" width="100%" />
 </p>
 
 <p align="center">
   <img src="./assets/connect.svg?v=3" alt="Connect with Vrushabh B" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/hey-vrushi-17">
+    <img src="https://streak-stats.demolab.com?user=hey-vrushi-17&background=0b0a17&border=2bd9ff&stroke=1e293b&ring=2bd9ff&fire=ff4f8b&currStreakNum=2bd9ff&sideNums=ff4f8b&currStreakLabel=f8fafc&sideLabels=cbd5e1&dates=94a3b8&hide_border=false" alt="GitHub Streak" width="100%" />
+  </a>
 </p>
 
 <p align="center">
@@ -609,7 +615,7 @@ def build_preview_html() -> str:
     <img src="./assets/hero.svg?v=3" alt="Hero" />
     <img src="./assets/about-life.svg?v=3" alt="About" />
     <img src="./assets/stack.svg?v=4" alt="Stack" />
-    <img src="./assets/id-dashboard.svg?v=3" alt="ID Dashboard" />
+    <img src="./assets/id-dashboard.svg?v=5" alt="ID Dashboard" />
     <img src="./assets/connect.svg?v=3" alt="Connect" />
     <div class="links">
       <a href="https://github.com/hey-vrushi-17" target="_blank" rel="noreferrer">GitHub</a>
