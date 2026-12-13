@@ -196,7 +196,7 @@ def build_hero(res: dict) -> str:
 
   <!-- Right portrait card -->
   <rect x="734" y="42" width="296" height="356" rx="18" fill="{CARD_BG}" stroke="url(#{ns}-border)" stroke-width="1.5" />
-  <image x="738" y="48" width="288" height="344" clip-path="url(#{ns}-portrait-clip)" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,{res["id_png"]}" />
+  <image x="738" y="48" width="288" height="344" clip-path="url(#{ns}-portrait-clip)" preserveAspectRatio="xMidYMin slice" href="data:image/png;base64,{res["id_png"]}" />
   <rect x="756" y="356" width="154" height="28" rx="14" fill="{CRIMSON}" />
   <text x="833" y="375" text-anchor="middle" class="{ns}-mono" font-size="12" font-weight="600" fill="{BG_NAVY}">VRUSHABH // ID</text>
 </svg>"""
@@ -453,7 +453,7 @@ def build_id_dashboard(res: dict) -> str:
       <text x="298" y="92" text-anchor="end" class="{ns}-mono" font-size="11" fill="{CRIMSON}">ACTIVE</text>
 
       <rect x="92" y="106" width="196" height="170" rx="14" fill="{CARD_INNER}" stroke="{BLUE}" stroke-opacity="0.35" />
-      <image x="94" y="108" width="192" height="166" clip-path="url(#{ns}-avatar-clip)" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,{res["id_png"]}" />
+      <image x="94" y="108" width="192" height="166" clip-path="url(#{ns}-avatar-clip)" preserveAspectRatio="xMidYMin slice" href="data:image/png;base64,{res["id_png"]}" />
 
       <text x="190" y="302" text-anchor="middle" class="{ns}-disp" font-size="22" fill="{TEXT_MAIN}">VRUSHABH B</text>
       <text x="190" y="324" text-anchor="middle" class="{ns}-mono" font-size="12" fill="{BLUE}">@hey-vrushi-17 · Belagavi</text>
@@ -509,13 +509,16 @@ def build_connect(res: dict) -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
 {common_defs(ns, res, w, h)}
   <defs>
-    <clipPath id="{ns}-pt-clip"><rect x="16" y="16" width="420" height="348" rx="16" /></clipPath>
+    <clipPath id="{ns}-pt-clip"><rect x="36" y="34" width="380" height="312" rx="18" /></clipPath>
   </defs>
-  <circle cx="210" cy="210" r="190" fill="url(#{ns}-glow-b)" />
+  <circle cx="226" cy="190" r="190" fill="url(#{ns}-glow-b)" />
   <circle cx="310" cy="230" r="150" fill="url(#{ns}-glow-r)" />
 
-  <!-- Pointing character on left -->
-  <image x="12" y="22" width="430" height="342" clip-path="url(#{ns}-pt-clip)" preserveAspectRatio="xMidYMax meet" href="data:image/png;base64,{res["pointing_png"]}" />
+  <!-- Real photo card on left -->
+  <rect x="36" y="34" width="380" height="312" rx="18" fill="{CARD_BG}" stroke="url(#{ns}-border)" stroke-width="1.5" />
+  <image x="40" y="38" width="372" height="304" clip-path="url(#{ns}-pt-clip)" preserveAspectRatio="xMidYMin slice" href="data:image/png;base64,{res["id_png"]}" />
+  <rect x="54" y="302" width="176" height="28" rx="14" fill="{CRIMSON}" />
+  <text x="142" y="321" text-anchor="middle" class="{ns}-mono" font-size="12" font-weight="600" fill="{BG_NAVY}">CONNECT // VRUSHABH</text>
 
   <!-- Right header + social cards -->
   <text x="448" y="54" class="{ns}-disp" font-size="26" fill="{TEXT_MAIN}">LET&apos;S CONNECT</text>
@@ -526,23 +529,23 @@ def build_connect(res: dict) -> str:
 
 def build_readme() -> str:
     return """<p align="center">
-  <img src="./assets/hero.svg?v=1" alt="Vrushabh B — Hero Banner" width="100%" />
+  <img src="./assets/hero.svg?v=2" alt="Vrushabh B — Hero Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/about-life.svg?v=1" alt="Capabilities and Focus" width="100%" />
+  <img src="./assets/about-life.svg?v=2" alt="Capabilities and Focus" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg?v=1" alt="Tech Stack Orbits" width="100%" />
+  <img src="./assets/stack.svg?v=2" alt="Tech Stack Orbits" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/id-dashboard.svg?v=1" alt="Verified ID and Telemetry" width="100%" />
+  <img src="./assets/id-dashboard.svg?v=2" alt="Verified ID and Telemetry" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/connect.svg?v=1" alt="Connect with Vrushabh B" width="100%" />
+  <img src="./assets/connect.svg?v=2" alt="Connect with Vrushabh B" width="100%" />
 </p>
 
 <p align="center">
@@ -579,11 +582,11 @@ def build_preview_html() -> str:
 </head>
 <body>
   <div class="wrap">
-    <img src="./assets/hero.svg?v=1" alt="Hero" />
-    <img src="./assets/about-life.svg?v=1" alt="About" />
-    <img src="./assets/stack.svg?v=1" alt="Stack" />
-    <img src="./assets/id-dashboard.svg?v=1" alt="ID Dashboard" />
-    <img src="./assets/connect.svg?v=1" alt="Connect" />
+    <img src="./assets/hero.svg?v=2" alt="Hero" />
+    <img src="./assets/about-life.svg?v=2" alt="About" />
+    <img src="./assets/stack.svg?v=2" alt="Stack" />
+    <img src="./assets/id-dashboard.svg?v=2" alt="ID Dashboard" />
+    <img src="./assets/connect.svg?v=2" alt="Connect" />
     <div class="links">
       <a href="https://github.com/hey-vrushi-17" target="_blank" rel="noreferrer">GitHub</a>
       <a href="https://www.linkedin.com/in/vrushabh-b-8b4489395" target="_blank" rel="noreferrer">LinkedIn</a>
