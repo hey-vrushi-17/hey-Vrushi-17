@@ -124,14 +124,14 @@ def build_hero(res: dict) -> str:
     k_starts = [0.0, 0.25, 0.50, 0.75]
     for i, role in enumerate(roles):
         t0 = k_starts[i]
-        t1 = t0 + 0.04
-        t2 = t0 + 0.21
+        t1 = t0 + 0.015
+        t2 = t0 + 0.235
         t3 = t0 + 0.25
         if i == 0:
-            kt = f"0; {t2:.2f}; {t3:.2f}; 0.96; 1"
+            kt = f"0; {t2:.3f}; {t3:.3f}; 0.985; 1"
             vals = "1; 1; 0; 0; 1"
         else:
-            kt = f"0; {t0:.2f}; {t1:.2f}; {t2:.2f}; {t3:.2f}; 1"
+            kt = f"0; {t0:.3f}; {t1:.3f}; {t2:.3f}; {t3:.3f}; 1"
             vals = "0; 0; 1; 1; 0; 0"
         base_op = "1" if i == 0 else "0"
         role_blocks.append(
@@ -509,16 +509,13 @@ def build_connect(res: dict) -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
 {common_defs(ns, res, w, h)}
   <defs>
-    <clipPath id="{ns}-pt-clip"><rect x="36" y="34" width="380" height="312" rx="18" /></clipPath>
+    <clipPath id="{ns}-pt-clip"><rect x="16" y="16" width="420" height="348" rx="16" /></clipPath>
   </defs>
-  <circle cx="226" cy="190" r="190" fill="url(#{ns}-glow-b)" />
+  <circle cx="210" cy="210" r="190" fill="url(#{ns}-glow-b)" />
   <circle cx="310" cy="230" r="150" fill="url(#{ns}-glow-r)" />
 
-  <!-- Real photo card on left -->
-  <rect x="36" y="34" width="380" height="312" rx="18" fill="{CARD_BG}" stroke="url(#{ns}-border)" stroke-width="1.5" />
-  <image x="40" y="38" width="372" height="304" clip-path="url(#{ns}-pt-clip)" preserveAspectRatio="xMidYMin slice" href="data:image/png;base64,{res["id_png"]}" />
-  <rect x="54" y="302" width="176" height="28" rx="14" fill="{CRIMSON}" />
-  <text x="142" y="321" text-anchor="middle" class="{ns}-mono" font-size="12" font-weight="600" fill="{BG_NAVY}">CONNECT // VRUSHABH</text>
+  <!-- Photorealistic pointing character on left -->
+  <image x="12" y="22" width="430" height="342" clip-path="url(#{ns}-pt-clip)" preserveAspectRatio="xMidYMax meet" href="data:image/png;base64,{res["pointing_png"]}" />
 
   <!-- Right header + social cards -->
   <text x="448" y="54" class="{ns}-disp" font-size="26" fill="{TEXT_MAIN}">LET&apos;S CONNECT</text>
@@ -529,23 +526,23 @@ def build_connect(res: dict) -> str:
 
 def build_readme() -> str:
     return """<p align="center">
-  <img src="./assets/hero.svg?v=2" alt="Vrushabh B — Hero Banner" width="100%" />
+  <img src="./assets/hero.svg?v=3" alt="Vrushabh B — Hero Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/about-life.svg?v=2" alt="Capabilities and Focus" width="100%" />
+  <img src="./assets/about-life.svg?v=3" alt="Capabilities and Focus" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg?v=2" alt="Tech Stack Orbits" width="100%" />
+  <img src="./assets/stack.svg?v=3" alt="Tech Stack Orbits" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/id-dashboard.svg?v=2" alt="Verified ID and Telemetry" width="100%" />
+  <img src="./assets/id-dashboard.svg?v=3" alt="Verified ID and Telemetry" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/connect.svg?v=2" alt="Connect with Vrushabh B" width="100%" />
+  <img src="./assets/connect.svg?v=3" alt="Connect with Vrushabh B" width="100%" />
 </p>
 
 <p align="center">
@@ -582,11 +579,11 @@ def build_preview_html() -> str:
 </head>
 <body>
   <div class="wrap">
-    <img src="./assets/hero.svg?v=2" alt="Hero" />
-    <img src="./assets/about-life.svg?v=2" alt="About" />
-    <img src="./assets/stack.svg?v=2" alt="Stack" />
-    <img src="./assets/id-dashboard.svg?v=2" alt="ID Dashboard" />
-    <img src="./assets/connect.svg?v=2" alt="Connect" />
+    <img src="./assets/hero.svg?v=3" alt="Hero" />
+    <img src="./assets/about-life.svg?v=3" alt="About" />
+    <img src="./assets/stack.svg?v=3" alt="Stack" />
+    <img src="./assets/id-dashboard.svg?v=3" alt="ID Dashboard" />
+    <img src="./assets/connect.svg?v=3" alt="Connect" />
     <div class="links">
       <a href="https://github.com/hey-vrushi-17" target="_blank" rel="noreferrer">GitHub</a>
       <a href="https://www.linkedin.com/in/vrushabh-b-8b4489395" target="_blank" rel="noreferrer">LinkedIn</a>

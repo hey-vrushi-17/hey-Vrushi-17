@@ -1,21 +1,21 @@
 <p align="center">
-  <img src="./assets/hero.svg?v=2" alt="Vrushabh B — Hero Banner" width="100%" />
+  <img src="./assets/hero.svg?v=3" alt="Vrushabh B — Hero Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/about-life.svg?v=2" alt="Capabilities and Focus" width="100%" />
+  <img src="./assets/about-life.svg?v=3" alt="Capabilities and Focus" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg?v=2" alt="Tech Stack Orbits" width="100%" />
+  <img src="./assets/stack.svg?v=3" alt="Tech Stack Orbits" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/id-dashboard.svg?v=2" alt="Verified ID and Telemetry" width="100%" />
+  <img src="./assets/id-dashboard.svg?v=3" alt="Verified ID and Telemetry" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/connect.svg?v=2" alt="Connect with Vrushabh B" width="100%" />
+  <img src="./assets/connect.svg?v=3" alt="Connect with Vrushabh B" width="100%" />
 </p>
 
 <p align="center">

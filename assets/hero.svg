@@ -84,16 +84,16 @@
 
   <!-- Cycling roles -->
   <text x="56" y="256" class="hero-disp" font-size="28" fill="#2bd9ff" opacity="1">Full-Stack Developer
-    <animate attributeName="opacity" dur="12s" begin="0s" repeatCount="indefinite" keyTimes="0; 0.21; 0.25; 0.96; 1" values="1; 1; 0; 0; 1" />
+    <animate attributeName="opacity" dur="12s" begin="0s" repeatCount="indefinite" keyTimes="0; 0.235; 0.250; 0.985; 1" values="1; 1; 0; 0; 1" />
   </text>
   <text x="56" y="256" class="hero-disp" font-size="28" fill="#2bd9ff" opacity="0">Flutter &amp; Mobile Builder
-    <animate attributeName="opacity" dur="12s" begin="0s" repeatCount="indefinite" keyTimes="0; 0.25; 0.29; 0.46; 0.50; 1" values="0; 0; 1; 1; 0; 0" />
+    <animate attributeName="opacity" dur="12s" begin="0s" repeatCount="indefinite" keyTimes="0; 0.250; 0.265; 0.485; 0.500; 1" values="0; 0; 1; 1; 0; 0" />
   </text>
   <text x="56" y="256" class="hero-disp" font-size="28" fill="#2bd9ff" opacity="0">Backend &amp; RTC Engineer
-    <animate attributeName="opacity" dur="12s" begin="0s" repeatCount="indefinite" keyTimes="0; 0.50; 0.54; 0.71; 0.75; 1" values="0; 0; 1; 1; 0; 0" />
+    <animate attributeName="opacity" dur="12s" begin="0s" repeatCount="indefinite" keyTimes="0; 0.500; 0.515; 0.735; 0.750; 1" values="0; 0; 1; 1; 0; 0" />
   </text>
   <text x="56" y="256" class="hero-disp" font-size="28" fill="#2bd9ff" opacity="0">Cloud &amp; UI Crafter
-    <animate attributeName="opacity" dur="12s" begin="0s" repeatCount="indefinite" keyTimes="0; 0.75; 0.79; 0.96; 1.00; 1" values="0; 0; 1; 1; 0; 0" />
+    <animate attributeName="opacity" dur="12s" begin="0s" repeatCount="indefinite" keyTimes="0; 0.750; 0.765; 0.985; 1.000; 1" values="0; 0; 1; 1; 0; 0" />
   </text>
 
   <!-- One-line pitch -->
