@@ -1,0 +1,7 @@
+Embedded Fonts (SIL Open Font License 1.1):
+- Space Grotesk (700) — https://github.com/floriankarsten/space-grotesk
+- JetBrains Mono (400, 600) — https://github.com/JetBrains/JetBrainsMono
+
+Icons:
+- Tech & social brand marks from Simple Icons (CC0 1.0): https://simpleicons.org
+- LinkedIn 'in' mark from LinkedIn Brand Guidelines.
