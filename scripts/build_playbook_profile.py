@@ -39,6 +39,15 @@ LINKEDIN_PATH = (
 )
 
 
+VSCODE_PATH = (
+    "M23.15 2.587L18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 "
+    "0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 "
+    "1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 "
+    "1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352z"
+    "m-5.146 14.861L10.826 12l7.178-5.448v10.896z"
+)
+
+
 def b64_file(path: Path) -> str:
     return base64.b64encode(path.read_bytes()).decode("ascii")
 
@@ -46,6 +55,7 @@ def b64_file(path: Path) -> str:
 def load_resources() -> dict:
     icons = json.loads((REFS_DIR / "icons.json").read_text(encoding="utf-8"))
     icons["linkedin"] = LINKEDIN_PATH
+    icons["vscode"] = VSCODE_PATH
     return {
         "font_display": b64_file(FONTS_DIR / "space-grotesk-700.woff2"),
         "font_mono_400": b64_file(FONTS_DIR / "jetbrains-mono-400.woff2"),
@@ -347,32 +357,49 @@ def build_stack(res: dict) -> str:
         orbit_svg.append("  </g>")
 
     groups = [
-        ("LANGUAGES", BLUE, ["TypeScript", "Python", "Dart", "C++"]),
-        ("FRONTEND &amp; 3D", CRIMSON, ["Next.js", "React", "React Three Fiber", "Flutter"]),
-        ("BACKEND &amp; DATA", BLUE, ["FastAPI", "Node.js", "LiveKit RTC", "MongoDB", "Firebase", "Redis"]),
-        ("INFRA &amp; TOOLS", CRIMSON, ["Google Cloud", "Vercel", "Docker", "GitHub Actions", "VS Code", "Git", "Android Studio", "Figma"]),
+        ("LANGUAGES", BLUE, [
+            ("TypeScript", "typescript"), ("Python", "python"),
+            ("Dart", "dart"), ("C++", "cplusplus"),
+        ]),
+        ("FRONTEND &amp; 3D", CRIMSON, [
+            ("Next.js", "nextdotjs"), ("React", "react"),
+            ("React Three Fiber", "threedotjs"), ("Flutter", "flutter"),
+        ]),
+        ("BACKEND &amp; DATA", BLUE, [
+            ("FastAPI", "fastapi"), ("Node.js", "nodedotjs"),
+            ("LiveKit RTC", "livekit"), ("MongoDB", "mongodb"),
+            ("Firebase", "firebase"), ("Redis", "redis"),
+        ]),
+        ("INFRA &amp; TOOLS", CRIMSON, [
+            ("Google Cloud", "googlecloud"), ("Vercel", "vercel"),
+            ("Docker", "docker"), ("GitHub Actions", "githubactions"),
+            ("VS Code", "vscode"), ("Git", "git"),
+            ("Android Studio", "androidstudio"), ("Figma", "figma"),
+        ]),
     ]
     chips_svg = []
-    cur_y = 84
+    cur_y = 86
     for g_title, col, items in groups:
-        chips_svg.append(f'  <text x="568" y="{cur_y}" class="{ns}-mono" font-size="12" font-weight="600" fill="{col}">{g_title}</text>')
-        cur_y += 14
-        cx_chip = 568
-        for item in items:
-            cw = max(62, len(item) * 8 + 24)
+        chips_svg.append(f'  <text x="566" y="{cur_y}" class="{ns}-mono" font-size="11.5" font-weight="600" fill="{col}">{g_title}</text>')
+        cur_y += 12
+        cx_chip = 566
+        for item, slug in items:
+            ip = icons.get(slug, "")
+            cw = max(78, len(item) * 7.6 + 38)
             if cx_chip + cw > 1044:
-                cx_chip = 568
+                cx_chip = 566
                 cur_y += 34
             chips_svg.append(
-                f'  <rect x="{cx_chip}" y="{cur_y}" width="{cw}" height="26" rx="8" fill="{CARD_INNER}" stroke="{col}" stroke-opacity="0.35" />\n'
-                f'  <text x="{cx_chip + cw/2:.1f}" y="{cur_y+17}" text-anchor="middle" class="{ns}-mono" font-size="11.5" fill="{TEXT_MAIN}">{html.escape(item)}</text>'
+                f'  <rect x="{cx_chip}" y="{cur_y}" width="{cw:.0f}" height="28" rx="9" fill="{CARD_INNER}" stroke="{col}" stroke-opacity="0.38" />\n'
+                f'  <g transform="translate({cx_chip + 10},{cur_y + 7}) scale(0.58)"><path d="{ip}" fill="{col}" /></g>\n'
+                f'  <text x="{cx_chip + 29}" y="{cur_y + 18}" class="{ns}-mono" font-size="11.5" font-weight="600" fill="{TEXT_MAIN}">{html.escape(item)}</text>'
             )
-            cx_chip += cw + 8
-        cur_y += 50
+            cx_chip += int(round(cw)) + 8
+        cur_y += 48
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
 {common_defs(ns, res, w, h)}
-  <text x="36" y="48" class="{ns}-disp" font-size="24" fill="{TEXT_MAIN}">TECH STACK</text>
+  <text x="36" y="48" class="{ns}-disp" font-size="24" fill="{TEXT_MAIN}">TECH STACK &amp; ENGINEERING ARSENAL</text>
   <text x="1044" y="47" text-anchor="end" class="{ns}-mono" font-size="12" fill="{BLUE}">ORBITAL // VERIFIED</text>
 
   <!-- Center core -->
@@ -534,7 +561,7 @@ def build_readme() -> str:
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg?v=3" alt="Tech Stack Orbits" width="100%" />
+  <img src="./assets/stack.svg?v=4" alt="Tech Stack Orbits" width="100%" />
 </p>
 
 <p align="center">
@@ -581,7 +608,7 @@ def build_preview_html() -> str:
   <div class="wrap">
     <img src="./assets/hero.svg?v=3" alt="Hero" />
     <img src="./assets/about-life.svg?v=3" alt="About" />
-    <img src="./assets/stack.svg?v=3" alt="Stack" />
+    <img src="./assets/stack.svg?v=4" alt="Stack" />
     <img src="./assets/id-dashboard.svg?v=3" alt="ID Dashboard" />
     <img src="./assets/connect.svg?v=3" alt="Connect" />
     <div class="links">
