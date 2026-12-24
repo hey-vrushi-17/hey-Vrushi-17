@@ -574,8 +574,16 @@ def build_readme() -> str:
 
 <p align="center">
   <a href="https://github.com/hey-vrushi-17">
-    <img src="https://streak-stats.demolab.com?user=hey-vrushi-17&background=0b0a17&border=2bd9ff&stroke=1e293b&ring=2bd9ff&fire=ff4f8b&currStreakNum=2bd9ff&sideNums=ff4f8b&currStreakLabel=f8fafc&sideLabels=cbd5e1&dates=94a3b8&hide_border=false" alt="GitHub Streak" width="100%" />
+    <img src="https://streak-stats.demolab.com?user=hey-vrushi-17&background=0b0a17&border=2bd9ff&stroke=1e293b&ring=2bd9ff&fire=ff4f8b&currStreakNum=2bd9ff&sideNums=ff4f8b&currStreakLabel=f8fafc&sideLabels=cbd5e1&dates=94a3b8&hide_border=false&cache=20261224" alt="GitHub Streak" width="100%" />
   </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hey-vrushi-17/hey-Vrushi-17/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hey-vrushi-17/hey-Vrushi-17/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/hey-vrushi-17/hey-Vrushi-17/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
