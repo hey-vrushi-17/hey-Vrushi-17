@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vrushabh B — Full-Stack Web &amp; App Developer</title>
+  <meta name="description" content="Portfolio of Vrushabh B (@hey-vrushi-17) — Full-Stack Web, Mobile, and Real-Time App Developer based in Belagavi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-dots" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top">Vrushabh B<span class="dot">.</span></a>
+      <div class="nav-links">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#stack">Stack</a>
+        <a href="#projects">Projects</a>
+        <a href="#connect">Connect</a>
+      </div>
+      <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle theme">
+        <span id="theme-icon">☀</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero reveal">
+      <div class="hero-copy">
+        <div class="status-pill">
+          <span class="pulse" aria-hidden="true"></span>
+          <span id="cycling-role">Full-Stack Developer</span>
+        </div>
+        <h1>
+          Building fast,<br />
+          <span class="grad-text">modern digital</span><br />
+          experiences.
+        </h1>
+        <p class="lead">
+          I'm <strong>Vrushabh B</strong> (<code>@hey-vrushi-17</code>) from <strong>Belagavi</strong> — crafting full-stack web platforms, cross-platform Flutter apps, 3D interfaces, and real-time systems.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore Projects →</a>
+          <a class="btn btn-ghost" href="#connect">Let's Connect</a>
+        </div>
+        <div class="hero-meta">
+          <span><strong>06</strong> Public Repos</span>
+          <span><strong>18</strong> Followers</span>
+          <span><strong>Belagavi, IN</strong></span>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <div class="photo-card tilt-card">
+          <div class="card-glow"></div>
+          <img src="./assets/vrushi.jpg" alt="Vrushabh B" class="hero-photo" />
+          <div class="photo-badge">
+            <span class="mono">@hey-vrushi-17</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D Ability Cards -->
+    <section id="capabilities" class="section reveal">
+      <div class="section-head">
+        <span class="eyebrow">01 // CAPABILITIES</span>
+        <h2>What I Build</h2>
+      </div>
+      <div class="grid-4">
+        <article class="ability-card tilt-card">
+          <div class="card-glow"></div>
+          <span class="card-num">01</span>
+          <h3>Full-Stack Web</h3>
+          <p>Type-safe, responsive web applications with Next.js, React, TypeScript, and FastAPI.</p>
+          <span class="card-tags">Next.js · React · TS</span>
+        </article>
+        <article class="ability-card tilt-card">
+          <div class="card-glow"></div>
+          <span class="card-num">02</span>
+          <h3>Mobile &amp; 3D UI</h3>
+          <p>Cross-platform mobile apps in Flutter &amp; Dart alongside interactive 3D web scenes.</p>
+          <span class="card-tags">Flutter · R3F · Figma</span>
+        </article>
+        <article class="ability-card tilt-card">
+          <div class="card-glow"></div>
+          <span class="card-num">03</span>
+          <h3>Real-Time &amp; Data</h3>
+          <p>Low-latency RTC pipelines and scalable backends backed by MongoDB, Firebase, and Redis.</p>
+          <span class="card-tags">Node.js · LiveKit · Redis</span>
+        </article>
+        <article class="ability-card tilt-card">
+          <div class="card-glow"></div>
+          <span class="card-num">04</span>
+          <h3>Cloud &amp; DevOps</h3>
+          <p>Containerized deployments and CI/CD workflows across Google Cloud, Vercel, and Docker.</p>
+          <span class="card-tags">GCP · Docker · Actions</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section id="stack" class="section reveal">
+      <div class="section-head row-between">
+        <div>
+          <span class="eyebrow">02 // ENGINEERING ARSENAL</span>
+          <h2>Tech Stack</h2>
+        </div>
+        <div class="filter-tabs" role="tablist" aria-label="Filter tech stack">
+          <button class="tab active" data-filter="all" type="button">All</button>
+          <button class="tab" data-filter="lang" type="button">Languages</button>
+          <button class="tab" data-filter="front" type="button">Frontend</button>
+          <button class="tab" data-filter="back" type="button">Backend</button>
+          <button class="tab" data-filter="infra" type="button">Infra &amp; Tools</button>
+        </div>
+      </div>
+
+      <div class="stack-grid" id="stack-grid">
+        <span class="chip" data-cat="lang">TypeScript</span>
+        <span class="chip" data-cat="lang">Python</span>
+        <span class="chip" data-cat="lang">Dart</span>
+        <span class="chip" data-cat="lang">C++</span>
+
+        <span class="chip" data-cat="front">Next.js</span>
+        <span class="chip" data-cat="front">React</span>
+        <span class="chip" data-cat="front">React Three Fiber</span>
+        <span class="chip" data-cat="front">Flutter</span>
+
+        <span class="chip" data-cat="back">FastAPI</span>
+        <span class="chip" data-cat="back">Node.js</span>
+        <span class="chip" data-cat="back">LiveKit RTC</span>
+        <span class="chip" data-cat="back">MongoDB</span>
+        <span class="chip" data-cat="back">Firebase</span>
+        <span class="chip" data-cat="back">Redis</span>
+
+        <span class="chip" data-cat="infra">Google Cloud</span>
+        <span class="chip" data-cat="infra">Vercel</span>
+        <span class="chip" data-cat="infra">Docker</span>
+        <span class="chip" data-cat="infra">GitHub Actions</span>
+        <span class="chip" data-cat="infra">VS Code</span>
+        <span class="chip" data-cat="infra">Git</span>
+        <span class="chip" data-cat="infra">Android Studio</span>
+        <span class="chip" data-cat="infra">Figma</span>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section reveal">
+      <div class="section-head">
+        <span class="eyebrow">03 // SELECTED WORK</span>
+        <h2>Featured Projects</h2>
+      </div>
+      <div class="grid-3">
+        <a class="project-card tilt-card" href="https://github.com/hey-vrushi-17/community-hall-booking-system" target="_blank" rel="noreferrer">
+          <div class="card-glow"></div>
+          <div class="project-top">
+            <span class="mono tag">TypeScript · Supabase</span>
+            <span class="mono stars">★ 3</span>
+          </div>
+          <h3>Community Hall Booking System</h3>
+          <p>Web-based platform for managing community hall availability, booking requests, maintenance schedules, and records.</p>
+          <span class="project-link">View Repository ↗</span>
+        </a>
+
+        <a class="project-card tilt-card" href="https://github.com/hey-vrushi-17/codealpha_StudentGradeTracker" target="_blank" rel="noreferrer">
+          <div class="card-glow"></div>
+          <div class="project-top">
+            <span class="mono tag">Java</span>
+            <span class="mono stars">★ 1</span>
+          </div>
+          <h3>Student Grade Tracker</h3>
+          <p>Java application to manage student details, subject marks, averages, percentages, and automated grade tracking.</p>
+          <span class="project-link">View Repository ↗</span>
+        </a>
+
+        <a class="project-card tilt-card" href="https://github.com/hey-vrushi-17/CodeAlpha_Stock-Trading" target="_blank" rel="noreferrer">
+          <div class="card-glow"></div>
+          <div class="project-top">
+            <span class="mono tag">Java</span>
+            <span class="mono stars">Console</span>
+          </div>
+          <h3>Stock Trading Simulator</h3>
+          <p>Console application simulating market data, buy/sell operations, portfolio tracking, and file-based persistence.</p>
+          <span class="project-link">View Repository ↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Connect -->
+    <section id="connect" class="section reveal">
+      <div class="connect-box">
+        <div class="connect-left">
+          <img src="./assets/id.png" alt="Vrushabh B" class="connect-avatar" />
+          <div>
+            <span class="eyebrow">04 // CONNECT</span>
+            <h2>Let's build something together.</h2>
+            <p class="muted">Based in Belagavi · Open to programming &amp; software collaborations.</p>
+          </div>
+        </div>
+        <div class="connect-links">
+          <a class="social-card" href="https://github.com/hey-vrushi-17" target="_blank" rel="noreferrer">
+            <div>
+              <strong>GitHub</strong>
+              <span class="mono">@hey-vrushi-17</span>
+            </div>
+            <span>↗</span>
+          </a>
+          <a class="social-card" href="https://www.linkedin.com/in/vrushabh-b-8b4489395" target="_blank" rel="noreferrer">
+            <div>
+              <strong>LinkedIn</strong>
+              <span class="mono">Vrushabh B</span>
+            </div>
+            <span>↗</span>
+          </a>
+          <a class="social-card" href="https://www.instagram.com/mr_vrushi_arasu_17?evlk=MWY5c3RjeGdzMHVseQ==" target="_blank" rel="noreferrer">
+            <div>
+              <strong>Instagram</strong>
+              <span class="mono">@mr_vrushi_arasu_17</span>
+            </div>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© 2026 Vrushabh B (@hey-vrushi-17)</span>
+    <span class="mono">Belagavi, India</span>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
